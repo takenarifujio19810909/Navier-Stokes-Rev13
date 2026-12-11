@@ -1,0 +1,54 @@
+{
+  "hilbert_cases": 160,
+  "hilbert_sufficient": 136,
+  "additional_over_crude": 40,
+  "gaussian_cases": 196,
+  "gaussian_sufficient": 151,
+  "gaussian_static": {
+    "A": "1",
+    "B": "0",
+    "m": 1,
+    "eta": "0",
+    "r": "111/2000",
+    "margin": "657/125000",
+    "pass_gate": true,
+    "D": "45/4",
+    "K": "50319/250",
+    "Q": "24",
+    "T": "0",
+    "W": "3873/1000"
+  },
+  "moment_cases": 108,
+  "cone_cases": 24,
+  "cone_sufficient": 24,
+  "localization_polynomial_cases": 84,
+  "fourth_harmonic": [
+    [
+      "0",
+      "0",
+      "63/125 - 66*I/125"
+    ],
+    [
+      "29/243 + 16*I/81",
+      "-133/729 - 56*I/729",
+      "416/729 - 68*I/729"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "python": "3.13.5",
+  "sympy": "1.14.0"
+}
