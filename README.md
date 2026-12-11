@@ -5,7 +5,8 @@
 **Author:** Takenari Fujio  
 **Version:** Rev13  
 **Date:** 11 December 2026  
-**Status:** Private review draft — not yet approved for public release.
+**Status:** Preprint published on Zenodo; repository prepared for public release.  
+**Preprint DOI:** [10.5281/zenodo.25088929](https://doi.org/10.5281/zenodo.25088929)
 
 ## 1. Research Overview
 
@@ -227,30 +228,41 @@ requirement before public release.
 
 ## 10. Citation
 
-Takenari Fujio (2026).
+Fujio, T. (2026).
 
-*Spectral transfer, pressure-independent exclusion and
-conditional continuation for three-dimensional
-Navier–Stokes dynamics.*
+*Spectral transfer, pressure-independent exclusion and conditional continuation for three-dimensional Navier–Stokes dynamics.*
 
-Revision 13.
+Revision 13. Zenodo.
 
-The final citation metadata and DOI will be provided
-when the corresponding public records are established.
+Published: 11 December 2026.
+
+**Preprint DOI:** https://doi.org/10.5281/zenodo.25088929
+
+**Concept DOI:** https://doi.org/10.5281/zenodo.25040818
+
+Please cite the version-specific DOI when referring to Revision 13.
 
 ## 11. Release Status
 
-This repository is currently maintained for private
-author review and independent specialist scrutiny.
+The accompanying Rev13 preprint was published on Zenodo
+on 11 December 2026 at 21:32 JST.
 
-Public release requires final review of the mathematical
-claims, bibliography, reproducibility records,
-related submissions, file integrity, and redistribution
-rights.
+https://doi.org/10.5281/zenodo.25088929
 
-A checksum manifest establishes file integrity,
-not mathematical correctness.
+This repository accompanies the preprint and provides
+computational materials for independent mathematical
+scrutiny and reproducibility.
 
-The existing SHA256SUMS manifest refers to the original
+The preprint has not been peer reviewed.
+
+The analytical proofs remain subject to independent
+specialist examination. No complete solution of the
+Navier–Stokes Millennium Prize problem is claimed.
+
+The SHA256SUMS manifest identifies the files in the
+corresponding repository snapshot.
+
+Public distribution remains subject to the applicable
+licensing terms and confirmation of redistribution rights.
 replay package and must be refreshed for the final
 release snapshot.
