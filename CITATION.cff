@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this research software or its computational results, please cite this repository."
+title: "Navier-Stokes Dynamics: Rev13 Reproducibility Package"
+type: software
+authors:
+  - family-names: "Fujio"
+    given-names: "Takenari"
+    affiliation: "Independent Researcher, Japan"
+version: "13"
+repository-code: "https://github.com/takenarifujio19810909/Navier-Stokes-Rev13"
+abstract: >-
+  Computational research package accompanying Revision 13
+  of Spectral transfer, pressure-independent exclusion
+  and conditional continuation for three-dimensional
+  Navier-Stokes dynamics. The package includes exact
+  arithmetic, symbolic verification, model-based tests,
+  computational datasets, and research figures.
+  No complete proof of the Navier-Stokes Millennium
+  Prize problem is claimed.
+keywords:
+  - Navier-Stokes equations
+  - Partial differential equations
+  - Spectral instability
+  - Pressure-independent exclusion
+  - Rigorous numerics
+  - Exact arithmetic
+  - Mathematical verification
+  - Reproducible research
+license: MIT
