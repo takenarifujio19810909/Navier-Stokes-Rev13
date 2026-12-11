@@ -262,7 +262,4 @@ Navier–Stokes Millennium Prize problem is claimed.
 The SHA256SUMS manifest identifies the files in the
 corresponding repository snapshot.
 
-Public distribution remains subject to the applicable
-licensing terms and confirmation of redistribution rights.
-replay package and must be refreshed for the final
-release snapshot.
+Public distribution remains subject to the applicable licensing terms and confirmation of redistribution rights.
