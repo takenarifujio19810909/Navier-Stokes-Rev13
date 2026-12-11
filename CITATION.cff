@@ -27,3 +27,13 @@ keywords:
   - Mathematical verification
   - Reproducible research
 license: MIT
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Fujio"
+      given-names: "Takenari"
+  title: "Spectral transfer, pressure-independent exclusion and conditional continuation for three-dimensional Navier-Stokes dynamics"
+  year: 2026
+  doi: "10.5281/zenodo.25088929"
+  url: "https://doi.org/10.5281/zenodo.25088929"
+  version: "Rev13"
